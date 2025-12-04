@@ -1,12 +1,12 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background: #f7f7f7;
+    background: #706c6c;
 }
 
 /* Header */
 header {
-    background: #1a1a1a;
+    background: #fd0000;
     color: white;
     padding: 40px 0;
     text-align: center;
